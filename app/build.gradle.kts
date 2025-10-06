@@ -37,8 +37,10 @@ android {
 
 dependencies {
     // Retrofit
-    implementation("com.squareup.retrofit2:retrofit:3.0.0")
-    implementation("ccom.squareup.retrofit2:converter-gson:3.0.0")
+    val retrofit = "3.0.0"
+    implementation("com.squareup.retrofit2:retrofit:$retrofit")
+    implementation("com.squareup.retrofit2:converter-gson:$retrofit")
+
 
 
     implementation(libs.androidx.core.ktx)
